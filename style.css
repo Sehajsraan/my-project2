@@ -1,0 +1,17 @@
+body{
+    text-align: center;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    background: #f6f6f6;;
+}
+.div{
+    width: 90px;
+    max-width: 320px;
+    padding: 2rem 1.8rem;
+    background: whitesmoke;
+    border-radius:12px;
+    box-shadow: 0 8px 18px ;
+    text-align:center;
+}
